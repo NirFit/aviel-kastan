@@ -20,7 +20,7 @@
 <a class="skip" href="#work">דילוג לתוכן</a>
 <header class="top" id="top">
   <a class="brand" href="#hero" aria-label="אביאל ב. קסטן, לראש הדף"><svg><use href="#ak"/></svg><span>אביאל ב. קסטן</span></a>
-  <nav aria-label="ראשי"><a href="#work">עבודות</a><a href="#pergola">פרגולות</a><a href="#services">שירותים</a></nav>
+  <nav aria-label="ראשי"><a href="#work">עבודות</a><a href="#make">עיצוב אישי</a><a href="#pergola">פרגולות</a><a href="#services">שירותים</a></nav>
   <a class="meet" href="#contact">תיאום פגישה</a>
 </header>
 
@@ -40,6 +40,19 @@
 <section class="work" id="work">
   <h2>עבודות</h2>
   <div class="spread" id="spread"></div>
+</section>
+
+<section class="make" id="make">
+  <div class="mtx"><h2>התריס שלכם, עוד לפני ההתקנה</h2></div>
+  <div class="room"><img src="img/rp_on.webp" alt="חדר עם חלון גדול, שמש שנכנסת ורצפת עץ" loading="lazy"><canvas id="rc" aria-hidden="true"></canvas></div>
+  <div class="ctl">
+    <label class="tl" for="tilt"><span>זווית השלבים</span><span id="tout">סגור</span></label>
+    <input id="tilt" type="range" min="0" max="100" value="0" aria-valuetext="סגור">
+    <div class="fin" role="radiogroup" aria-label="גוון השלבים" id="fin"></div>
+    <button type="button" class="lift" id="lift" aria-pressed="false">להרים את התריס</button>
+    <button type="button" class="send" id="pickit">לשלוח לאביאל את הבחירה</button>
+    <small>הדמיה. הגוונים להמחשה, ואת הגוון הסופי בוחרים עם אביאל.</small>
+  </div>
 </section>
 
 <section class="perg" id="pergola">
